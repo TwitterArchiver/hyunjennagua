@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1965246583379034117",
+    "conversation_id": "2134259424315466122",
+    "created_at": "2026-12-19T13:30:00.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T14:30:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134280086631415926"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2126567308810215424",
+          "start": 0,
+          "username": "Ouroboros_035"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134280086631415926",
+    "in_reply_to_user_id": "2126567308810215424",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134259424315466122",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Ouroboros_035 懂你意思"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965246583379034117",
+        "conversation_id": "2134259424315466122",
+        "created_at": "2026-12-19T13:30:00.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T14:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134280086631415926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2126567308810215424",
+              "start": 0,
+              "username": "Ouroboros_035"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134280086631415926",
+        "in_reply_to_user_id": "2126567308810215424",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134259424315466122",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Ouroboros_035 懂你意思"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2126567308810215424",
+        "conversation_id": "2134259424315466122",
+        "created_at": "2026-12-19T12:07:54.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T13:07:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134259424315466122"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2134259424315466122",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 119,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我想屠中国精神科医生有没有懂的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T02:51:21.000Z",
+        "description": "小号：@hyunjennnagua\n好闺蜜：@colleen_ab6642 @mikeas846141091🥰🥰🤤\n互fo私信\n🩸💊匿名👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "hyunjennnagua"
+              },
+              {
+                "end": 37,
+                "start": 22,
+                "username": "colleen_ab6642"
+              },
+              {
+                "end": 54,
+                "start": 38,
+                "username": "mikeas846141091"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jennie62981",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jennie62981",
+                "start": 0,
+                "url": "https://t.co/ia6I6dIa70"
+              }
+            ]
+          }
+        },
+        "id": "1965246583379034117",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2134280086631415926",
+        "name": "南瓜",
+        "pinned_tweet_id": "2129187687957667846",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965246583379034117/1776418168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131604682934304768/4sc1IG5__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2258,
+          "following_count": 1236,
+          "like_count": 13360,
+          "listed_count": 1,
+          "media_count": 540,
+          "tweet_count": 6292
+        },
+        "url": "https://t.co/ia6I6dIa70",
+        "username": "hyunjennagua",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-28T06:45:01.000Z",
+        "description": "将失而不还",
+        "id": "2126567308810215424",
+        "is_identity_verified": false,
+        "location": "愚人船",
+        "most_recent_tweet_id": "2134266207469736241",
+        "name": "林情2.0",
+        "pinned_tweet_id": "2133077346710159602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2126567308810215424/1795848763",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129471316633763840/juE3mrET_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 114,
+          "following_count": 167,
+          "like_count": 790,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 76
+        },
+        "url": "",
+        "username": "Ouroboros_035",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

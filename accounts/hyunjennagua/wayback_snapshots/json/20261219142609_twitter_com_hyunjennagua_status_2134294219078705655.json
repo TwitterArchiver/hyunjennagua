@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1965246583379034117",
+    "conversation_id": "2134287286129107417",
+    "created_at": "2026-12-19T14:26:09.000Z",
+    "display_text_range": [
+      10,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-19T15:26:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134294219078705655"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1640016063478857729",
+          "start": 0,
+          "username": "RedTing5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134294219078705655",
+    "in_reply_to_user_id": "1640016063478857729",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134290557266543090",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@RedTing5 😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965246583379034117",
+        "conversation_id": "2134287286129107417",
+        "created_at": "2026-12-19T14:26:09.000Z",
+        "display_text_range": [
+          10,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T15:26:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134294219078705655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1640016063478857729",
+              "start": 0,
+              "username": "RedTing5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134294219078705655",
+        "in_reply_to_user_id": "1640016063478857729",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134290557266543090",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RedTing5 😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1640016063478857729",
+        "conversation_id": "2134287286129107417",
+        "created_at": "2026-12-19T14:11:36.000Z",
+        "display_text_range": [
+          14,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-19T15:11:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134290557266543090"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1965246583379034117",
+              "start": 0,
+              "username": "hyunjennagua"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134290557266543090",
+        "in_reply_to_user_id": "1965246583379034117",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134287286129107417",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hyunjennagua 我是个失败者"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T02:51:21.000Z",
+        "description": "小号：@hyunjennnagua\n好闺蜜：@colleen_ab6642 @mikeas846141091🥰🥰🤤\n互fo私信\n🩸💊匿名👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "hyunjennnagua"
+              },
+              {
+                "end": 37,
+                "start": 22,
+                "username": "colleen_ab6642"
+              },
+              {
+                "end": 54,
+                "start": 38,
+                "username": "mikeas846141091"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jennie62981",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jennie62981",
+                "start": 0,
+                "url": "https://t.co/ia6I6dIa70"
+              }
+            ]
+          }
+        },
+        "id": "1965246583379034117",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2134294219078705655",
+        "name": "南瓜",
+        "pinned_tweet_id": "2129187687957667846",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965246583379034117/1776418168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131604682934304768/4sc1IG5__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2259,
+          "following_count": 1237,
+          "like_count": 13361,
+          "listed_count": 1,
+          "media_count": 540,
+          "tweet_count": 6294
+        },
+        "url": "https://t.co/ia6I6dIa70",
+        "username": "hyunjennagua",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-03-26T15:41:26.000Z",
+        "description": "2008.01.05/重度抑郁/恐怖性焦虑/中度精神问题/严重人际关系问题/戒🈹/戒o💊不会社交/可以互关呀/低精力/我爱你们\n想能认识更多和我一样的人\n我在努力治疗中\n防走丢@RedMesh5",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 97,
+                "start": 88,
+                "username": "RedMesh5"
+              }
+            ]
+          }
+        },
+        "id": "1640016063478857729",
+        "is_identity_verified": false,
+        "location": "互联网角落",
+        "most_recent_tweet_id": "2134290557266543090",
+        "name": "Red Ting",
+        "pinned_tweet_id": "2113984513428578434",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1640016063478857729/1792847547",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113981081703628801/1WIS_9Uf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 226,
+          "following_count": 515,
+          "like_count": 7410,
+          "listed_count": 0,
+          "media_count": 100,
+          "tweet_count": 2770
+        },
+        "url": "",
+        "username": "RedTing5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1965246583379034117",
+    "conversation_id": "2117949148834251235",
+    "created_at": "2026-11-04T12:34:43.000Z",
+    "display_text_range": [
+      9,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T13:34:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117958721250942984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2074616228300353536",
+          "start": 0,
+          "username": "xxbxixi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117958721250942984",
+    "in_reply_to_user_id": "2074616228300353536",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117949148834251235",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xxbxixi 我操….试试申诉呢"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 333,
+        "media_key": "3_2117949126591819776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWR3gl7asAAzmem.jpg",
+        "width": 706
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965246583379034117",
+        "conversation_id": "2117949148834251235",
+        "created_at": "2026-11-04T12:34:43.000Z",
+        "display_text_range": [
+          9,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T13:34:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117958721250942984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2074616228300353536",
+              "start": 0,
+              "username": "xxbxixi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117958721250942984",
+        "in_reply_to_user_id": "2074616228300353536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117949148834251235",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xxbxixi 我操….试试申诉呢"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117949126591819776"
+          ]
+        },
+        "author_id": "2074616228300353536",
+        "conversation_id": "2117949148834251235",
+        "created_at": "2026-11-04T11:56:41.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T12:56:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117949148834251235"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eVzmYMSl2S",
+              "end": 45,
+              "expanded_url": "https://x.com/xxbxixi/status/2117949148834251235/photo/1",
+              "media_key": "3_2117949126591819776",
+              "start": 22,
+              "url": "https://t.co/eVzmYMSl2S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117949148834251235",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117949126591819776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "终于走到这一步了吗我快300fo了唉好无语 https://t.co/eVzmYMSl2S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T02:51:21.000Z",
+        "description": "小号：@hyunjennnagua\n好闺蜜：@colleen_ab6642 @mikeas846141091🥰🥰🤤\n互fo私信\n🩸💊匿名👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "hyunjennnagua"
+              },
+              {
+                "end": 37,
+                "start": 22,
+                "username": "colleen_ab6642"
+              },
+              {
+                "end": 54,
+                "start": 38,
+                "username": "mikeas846141091"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jennie62981",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jennie62981",
+                "start": 0,
+                "url": "https://t.co/ia6I6dIa70"
+              }
+            ]
+          }
+        },
+        "id": "1965246583379034117",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2117958721250942984",
+        "name": "南瓜",
+        "pinned_tweet_id": "2111016573461024789",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965246583379034117/1776418168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052323306418626566/s5rMwD5k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2227,
+          "following_count": 1248,
+          "like_count": 12690,
+          "listed_count": 1,
+          "media_count": 517,
+          "tweet_count": 5882
+        },
+        "url": "https://t.co/ia6I6dIa70",
+        "username": "hyunjennagua",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-07T22:07:52.000Z",
+        "description": "叫我笑笑｜无限期躺平｜💊🔪｜同类互fo｜第一人格@xxxixixm",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "xxxixixm"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xmimi42164",
+                "end": 23,
+                "expanded_url": "https://ngl.link/xmimi42164",
+                "start": 0,
+                "url": "https://t.co/1uoi9oEgHh"
+              }
+            ]
+          }
+        },
+        "id": "2074616228300353536",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117949313523618216",
+        "name": "网警卫",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074616228300353536/1792596304",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099179816323096576/YyiBEJaQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 37,
+          "like_count": 197,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 150
+        },
+        "url": "https://t.co/1uoi9oEgHh",
+        "username": "xxbxixi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

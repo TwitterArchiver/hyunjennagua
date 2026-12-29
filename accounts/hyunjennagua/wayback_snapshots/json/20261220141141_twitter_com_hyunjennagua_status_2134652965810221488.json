@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1965246583379034117",
+    "conversation_id": "2134652965810221488",
+    "created_at": "2026-12-20T14:11:41.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-20T15:11:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2134652965810221488"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1766616136936759296",
+          "start": 3,
+          "username": "GertrudMan66504"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2134652965810221488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 12
+    },
+    "referenced_tweets": [
+      {
+        "id": "2134508965291831737",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GertrudMan66504: 我嘴上说着老天不公，实际上自己也没有努力。但我生下来就这么懒惰，为什么老天不给我一个努力的性格，说到底还是老天不公。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965246583379034117",
+        "conversation_id": "2134652965810221488",
+        "created_at": "2026-12-20T14:11:41.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T15:11:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2134652965810221488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1766616136936759296",
+              "start": 3,
+              "username": "GertrudMan66504"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2134652965810221488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2134508965291831737",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GertrudMan66504: 我嘴上说着老天不公，实际上自己也没有努力。但我生下来就这么懒惰，为什么老天不给我一个努力的性格，说到底还是老天不公。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1766616136936759296",
+        "conversation_id": "2134508965291831737",
+        "created_at": "2026-12-20T04:39:29.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-20T05:39:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2134508965291831737"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2134508965291831737",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1185,
+          "like_count": 69,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "我嘴上说着老天不公，实际上自己也没有努力。但我生下来就这么懒惰，为什么老天不给我一个努力的性格，说到底还是老天不公。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T02:51:21.000Z",
+        "description": "小号：@hyunjennnagua\n好闺蜜：@colleen_ab6642 @mikeas846141091🥰🥰🤤\n互fo私信\n🩸💊匿名👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "hyunjennnagua"
+              },
+              {
+                "end": 37,
+                "start": 22,
+                "username": "colleen_ab6642"
+              },
+              {
+                "end": 54,
+                "start": 38,
+                "username": "mikeas846141091"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jennie62981",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jennie62981",
+                "start": 0,
+                "url": "https://t.co/ia6I6dIa70"
+              }
+            ]
+          }
+        },
+        "id": "1965246583379034117",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2134652965810221488",
+        "name": "南瓜",
+        "pinned_tweet_id": "2134646131061887295",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965246583379034117/1776418168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131604682934304768/4sc1IG5__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2261,
+          "following_count": 1238,
+          "like_count": 13385,
+          "listed_count": 1,
+          "media_count": 543,
+          "tweet_count": 6317
+        },
+        "url": "https://t.co/ia6I6dIa70",
+        "username": "hyunjennagua",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-10T00:04:56.000Z",
+        "description": "防炸:@LeidaMauri15569                                                                                                              发匿名问题给我👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 3,
+                "username": "LeidaMauri15569"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ot78725",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ot78725",
+                "start": 0,
+                "url": "https://t.co/S7HTaFqgJ8"
+              }
+            ]
+          }
+        },
+        "id": "1766616136936759296",
+        "is_identity_verified": false,
+        "location": "沃尔库塔-5",
+        "most_recent_tweet_id": "2134649364916408491",
+        "name": "OT夏树",
+        "pinned_tweet_id": "2128395535493320903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766616136936759296/1795359721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124518766507896833/J_e8ve_d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 346,
+          "following_count": 298,
+          "like_count": 3671,
+          "listed_count": 0,
+          "media_count": 151,
+          "tweet_count": 951
+        },
+        "url": "https://t.co/S7HTaFqgJ8",
+        "username": "GertrudMan66504",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

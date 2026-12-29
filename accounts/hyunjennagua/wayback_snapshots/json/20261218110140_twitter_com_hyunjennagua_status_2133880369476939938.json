@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1965246583379034117",
+    "conversation_id": "2133576366797070382",
+    "created_at": "2026-12-18T11:01:40.000Z",
+    "display_text_range": [
+      17,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-18T12:01:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2133880369476939938"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1766616136936759296",
+          "start": 0,
+          "username": "GertrudMan66504"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2133880369476939938",
+    "in_reply_to_user_id": "1766616136936759296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2133864023800340559",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@GertrudMan66504 谢谢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1965246583379034117",
+        "conversation_id": "2133576366797070382",
+        "created_at": "2026-12-18T11:01:40.000Z",
+        "display_text_range": [
+          17,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T12:01:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133880369476939938"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1766616136936759296",
+              "start": 0,
+              "username": "GertrudMan66504"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133880369476939938",
+        "in_reply_to_user_id": "1766616136936759296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133864023800340559",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@GertrudMan66504 谢谢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1766616136936759296",
+        "conversation_id": "2133576366797070382",
+        "created_at": "2026-12-18T09:56:43.000Z",
+        "display_text_range": [
+          14,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-18T10:56:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2133864023800340559"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1965246583379034117",
+              "start": 0,
+              "username": "hyunjennagua"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "mobile.yangkeduo.com/goods.html?ps=…",
+              "end": 37,
+              "expanded_url": "https://mobile.yangkeduo.com/goods.html?ps=zJj02cZYZY",
+              "start": 14,
+              "unwound_url": "https://mobile.yangkeduo.com/goods.html?goods_id=581498040239&page_from=202&pxq_secret_key=SL6LRFSAT2XTUYXMGDU3LLKUMB4WGNTXKOH62LGMBFHQHQQR3PBQ&_oak_share_snapshot_num=1590&_oak_share_time=1797587766&share_oak_rcto=YWLFjznqXQ62o1yd-45dBIP1FZXZdxt0eikXNUVOAvSogYIZ9_YE4Jg8&_oak_share_ticket=01-0000000029-a01c1a5ceebc742afde7d4805df9275e5b7a2f2e23307dd5ec75c2c22ee6bd4c-1798883776&share_uin=BIZMFXX4T5THGBZW6ZISN7PM3M_GEXDA&refer_share_id=f7bd439e45fa483abb28bca5a4bbf216&refer_share_uin=BIZMFXX4T5THGBZW6ZISN7PM3M_GEXDA&refer_share_channel=copy_link&refer_share_form=text",
+              "url": "https://t.co/Hw7p78XF8A"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2133864023800340559",
+        "in_reply_to_user_id": "1965246583379034117",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2133858970674884624",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hyunjennagua https://t.co/Hw7p78XF8A\n不过注意，一般情况下效果没这么好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-09T02:51:21.000Z",
+        "description": "小号：@hyunjennnagua\n好闺蜜：@colleen_ab6642 @mikeas846141091🥰🥰🤤\n互fo私信\n🩸💊匿名👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 3,
+                "username": "hyunjennnagua"
+              },
+              {
+                "end": 37,
+                "start": 22,
+                "username": "colleen_ab6642"
+              },
+              {
+                "end": 54,
+                "start": 38,
+                "username": "mikeas846141091"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jennie62981",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jennie62981",
+                "start": 0,
+                "url": "https://t.co/ia6I6dIa70"
+              }
+            ]
+          }
+        },
+        "id": "1965246583379034117",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2133880369476939938",
+        "name": "南瓜",
+        "pinned_tweet_id": "2129187687957667846",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965246583379034117/1776418168",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131604682934304768/4sc1IG5__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2261,
+          "following_count": 1232,
+          "like_count": 13332,
+          "listed_count": 1,
+          "media_count": 539,
+          "tweet_count": 6280
+        },
+        "url": "https://t.co/ia6I6dIa70",
+        "username": "hyunjennagua",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-10T00:04:56.000Z",
+        "description": "防炸:@LeidaMauri15569                                                                                                              发匿名问题给我👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 3,
+                "username": "LeidaMauri15569"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ot78725",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ot78725",
+                "start": 0,
+                "url": "https://t.co/S7HTaFqgJ8"
+              }
+            ]
+          }
+        },
+        "id": "1766616136936759296",
+        "is_identity_verified": false,
+        "location": "沃尔库塔-5",
+        "most_recent_tweet_id": "2133872317474205856",
+        "name": "OT夏树",
+        "pinned_tweet_id": "2128395535493320903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1766616136936759296/1795359721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124518766507896833/J_e8ve_d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 278,
+          "like_count": 2991,
+          "listed_count": 0,
+          "media_count": 135,
+          "tweet_count": 820
+        },
+        "url": "https://t.co/S7HTaFqgJ8",
+        "username": "GertrudMan66504",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
